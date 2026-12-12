@@ -9,6 +9,8 @@ import { join } from "node:path";
 // Entry: two stars from the packet itself — third packet this week, boiled at
 // 2:47am in the same unwashed mug, over an essay due at nine. The noodle gave
 // its best three minutes; the payoff is what it got back.
+// (179 characters: star rating folded into the complaint, the night's specifics,
+// and a clean landing rather than a whine.)
 const ENTRY =
   "Two stars: third packet this week, boiled at 2:47am in the same unwashed mug, over an essay due at nine. I gave him my best three minutes; he repaid me with chopsticks and regret.";
 
